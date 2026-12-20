@@ -1,6 +1,6 @@
 # @sahiixx Portfolio
 
-Generated: 2026-12-13 16:58 UTC
+Generated: 2026-12-20 08:58 UTC
 Total Public Repos: 226
 
 ## Core Projects (Agents & Systems)
@@ -113,7 +113,8 @@ Total Public Repos: 226
 
 | Repo | Language | Stars | Updated |
 |------|----------|-------|---------|
-| [autogenous](https://github.com/sahiixx/autogenous) | - | 1⭐ | 2026-10-15 |
+| [autogenous](https://github.com/sahiixx/autogenous) | - | 0⭐ | 2026-12-17 |
+| [SophiApp](https://github.com/sahiixx/SophiApp) | C# | 0⭐ | 2026-12-15 |
 | [laya](https://github.com/sahiixx/laya) | - | 0⭐ | 2026-10-02 |
 | [llama-cookbook](https://github.com/sahiixx/llama-cookbook) | Jupyter Notebook | 0⭐ | 2026-09-22 |
 | [OpenManus](https://github.com/sahiixx/OpenManus) | HTML | 0⭐ | 2026-09-21 |
@@ -132,7 +133,6 @@ Total Public Repos: 226
 | [ClueArk](https://github.com/sahiixx/ClueArk) | TypeScript | 0⭐ | 2026-08-10 |
 | [docsb](https://github.com/sahiixx/docsb) | TypeScript | 0⭐ | 2026-08-10 |
 | [awesome](https://github.com/sahiixx/awesome) | - | 0⭐ | 2026-08-10 |
-| [public-apis](https://github.com/sahiixx/public-apis) | Python | 0⭐ | 2026-08-10 |
 | *...and 56 more forks* | | | |
 
 ## Language Distribution
